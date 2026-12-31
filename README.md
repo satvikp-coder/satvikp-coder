@@ -9,6 +9,16 @@ CS student building tools to keep people safe online, and learning research.
 - Now: research on phishing detection with small language models, and a perovskite solar cell dashboard.
 - Reach me: [LinkedIn](https://www.linkedin.com/in/satvik-hitesh-patel-65b9b428a/) | University email: satvik.p@ahduni.edu.in | Personal: satvikb0301@gmail.com
 
+## Recent Open Source Merges (CNCF & OWASP)
+
+- **[Project-HAMi/HAMi#4150](https://github.com/Project-HAMi/HAMi/pull/4150)** — `fix(scheduler): export a shared MIG slice once in /metrics` (merged, closes `#4142`)
+- **[kubescape/kubescape#7744](https://github.com/kubescape/kubescape/pull/7744)** — `fix(cel): saturate pending variable cost to prevent int64 overflow` (merged)
+- **[OWASP/legacy2mcp#505](https://github.com/OWASP/legacy2mcp/pull/505)** — Reject joined EDIFACT interchanges with conflicting `UNA` segment terminators (merged via `#516`, released in [`v0.14.0`](https://github.com/OWASP/legacy2mcp/releases/tag/v0.14.0))
+
+### Featured Prototype
+
+- **[opencost-gpu-state-poc](https://github.com/satvikp-coder/opencost-gpu-state-poc)** — Zero-dependency Go 4-state GPU busy/idle classifier, Prometheus parser, hysteresis, and replay CLI (`v0.6`, commit `f725122`) built for OpenCost `#4260` / CNCF LFX 2027 Term 1.
+
 ## What I work with
 
 **Core**
