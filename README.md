@@ -15,14 +15,19 @@ CS student building tools to keep people safe online, and learning research.
 - **[kubescape/kubescape#7744](https://github.com/kubescape/kubescape/pull/7744)** — `fix(cel): saturate pending variable cost to prevent int64 overflow` (merged)
 - **[OWASP/legacy2mcp#505](https://github.com/OWASP/legacy2mcp/pull/505)** — Reject joined EDIFACT interchanges with conflicting `UNA` segment terminators (merged via `#516`, released in [`v0.14.0`](https://github.com/OWASP/legacy2mcp/releases/tag/v0.14.0))
 
-### Open OpenCost PRs
+### Open OpenCost PRs & Filed Issues
 
+- **[opencost/opencost#4663](https://github.com/opencost/opencost/pull/4663)** — `fix(costmodel): handle non-finite custom pricing values in getNodePricing` (DCO + Snyk green)
+- **[opencost/opencost#4662](https://github.com/opencost/opencost/pull/4662)** — `fix(opencost): replace +/-Inf in allocation SanitizeNaN helpers` (fixes `#4564`; DCO + Snyk green)
 - **[opencost/opencost#4631](https://github.com/opencost/opencost/pull/4631)** — `fix(alibaba): honor isBillingItem, guard nil response, and bound pagination` (fixes `#4623`; DCO + Snyk green)
 - **[opencost/opencost#4532](https://github.com/opencost/opencost/pull/4532)** — Sanitize `±Inf` in `GPUAllocation.SanitizeNaN` (community-approved)
+- Issues filed: **[jaegertracing/jaeger#10760](https://github.com/jaegertracing/jaeger/issues/10760)** (UTF-8 sanitizer skips span link attributes), **[opencost/opencost#4664](https://github.com/opencost/opencost/issues/4664)** (Azure `getRegions` nil derefs)
 
-### Featured Prototype
+### Featured Open-Source Prototypes
 
 - **[opencost-gpu-state-poc](https://github.com/satvikp-coder/opencost-gpu-state-poc)** — Zero-dependency Go 4-state GPU busy/idle classifier, Prometheus/CSV replay CLI, OpenCost integration bridge, and ablation lab (`v0.8`, commit `01e9abc`, CI green run `52892249289`) built for OpenCost `#4260` / CNCF LFX 2027 Term 1.
+- **[hami-opencost-reconcile](https://github.com/satvikp-coder/hami-opencost-reconcile)** — Zero-dependency Go PoC reconciling HAMi `/metrics` (`#4150`) with OpenCost fractional GPU allocation (`#3073` / `opencost#3828`, commit `9a79fb3`).
+- **[jaeger-mcp-eval](https://github.com/satvikp-coder/jaeger-mcp-eval)** — Offline 10-scenario Jaeger MCP benchmark comparing JSON Schema compaction and bounded critical-path outputs (`#2027` / `#9330`, commit `408324d`).
 
 ## What I work with
 
